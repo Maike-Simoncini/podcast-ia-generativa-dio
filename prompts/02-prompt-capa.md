@@ -1,0 +1,1 @@
+Minimalist modern tech podcast cover art, dark mode aesthetic with deep navy blue, cyan, and indigo neon gradients, a sleek glowing futuristic microphone fused with subtle digital shield and circuit board patterns, clean geometric composition, studio lighting, ultra detailed, 8k resolution, square 1:1 aspect ratio, no text --v 6.0 --ar 1:1
